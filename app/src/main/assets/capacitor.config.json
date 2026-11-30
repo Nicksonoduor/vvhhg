@@ -1,0 +1,19 @@
+{
+	"appId": "com.nairobskybound.ke",
+	"appName": "Nairobi Skybound",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"server": {
+		"androidScheme": "https",
+		"allowNavigation": [
+			"maps.googleapis.com",
+			"maps.gstatic.com"
+		]
+	},
+	"android": {
+		"backgroundColor": "#020617",
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}
